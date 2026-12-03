@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>PayloadContent</key>
+	<array>
+		<dict>
+			<key>PayloadContent</key>
+			<dict>
+				<key>com.google.Chrome</key>
+				<dict>
+					<key>Forced</key>
+					<array>
+						<dict>
+							<key>mcx_preference_settings</key>
+							<dict>
+								<key>EncryptedClientHelloEnabled</key>
+								<false/>
+							</dict>
+						</dict>
+					</array>
+				</dict>
+			</dict>
+			<key>PayloadDisplayName</key>
+			<string>Google Chrome</string>
+			<key>PayloadIdentifier</key>
+			<string>com.bytebunch.chrome-ech-off.chrome</string>
+			<key>PayloadType</key>
+			<string>com.apple.ManagedClient.preferences</string>
+			<key>PayloadUUID</key>
+			<string>6F4881FF-62B2-413D-BEBF-C28914C36C0B</string>
+			<key>PayloadVersion</key>
+			<integer>1</integer>
+		</dict>
+	</array>
+	<key>PayloadDescription</key>
+	<string>Turns off Encrypted Client Hello (ECH) in Google Chrome: EncryptedClientHelloEnabled = false. Remove it to undo.</string>
+	<key>PayloadDisplayName</key>
+	<string>Chrome: Encrypted ClientHello off</string>
+	<key>PayloadIdentifier</key>
+	<string>com.bytebunch.chrome-ech-off</string>
+	<key>PayloadOrganization</key>
+	<string>Byte World</string>
+	<key>PayloadScope</key>
+	<string>System</string>
+	<key>PayloadType</key>
+	<string>Configuration</string>
+	<key>PayloadUUID</key>
+	<string>CC0AE070-3D64-4E48-BE88-E4C699E1CD46</string>
+	<key>PayloadVersion</key>
+	<integer>1</integer>
+</dict>
+</plist>
